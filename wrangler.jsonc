@@ -1,1 +1,10 @@
-{"$schema":"node_modules/wrangler/config-schema.json","assets":{"directory":"./static"},"compatibility_date":"2026-11-01","main":"src/index.ts","name":"fresh-rss-proxy"}
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"assets": {
+		"directory": "./static"
+	},
+	"compatibility_date": "2026-11-01",
+	"main": "src/index.ts",
+	"name": "fresh-rss-proxy",
+	"preview_urls": true
+}
