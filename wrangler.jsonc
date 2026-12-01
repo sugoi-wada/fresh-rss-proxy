@@ -6,5 +6,11 @@
 	"compatibility_date": "2026-11-01",
 	"main": "src/index.ts",
 	"name": "fresh-rss-proxy",
-	"preview_urls": true
+	"preview_urls": true,
+	"routes": [
+		{
+			"pattern": "rss-proxy.wada.page",
+			"custom_domain": true
+		}
+	]
 }
